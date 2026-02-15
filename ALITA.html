@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Miku ❤️</title>
+
+<style>
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+    color: white;
+}
+
+h1 {
+    font-size: 34px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+h2 {
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+button {
+    padding: 12px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.15);
+}
+
+.yesBtn {
+    background: linear-gradient(45deg, #00c853, #69f0ae);
+    color: white;
+    box-shadow: 0 0 15px rgba(0,200,83,0.6);
+}
+
+.noBtn {
+    background: linear-gradient(45deg, #ff1744, #ff8a80);
+    color: white;
+    box-shadow: 0 0 15px rgba(255,23,68,0.6);
+    position: relative;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Being yours I never realised I haven't heard your voice yet once!</h1>
+<h2>So would you let me hear your voice? Pretty please Miku ji.</h2>
+
+<button class="yesBtn">Yes</button>
+<button class="noBtn">No</button>
+
+<script>
+const yesBtn = document.querySelector(".yesBtn");
+const noBtn = document.querySelector(".noBtn");
+
+yesBtn.addEventListener("click", function() {
+    alert("Aww… I knew you'd say yes 😌\nNow I’m officially smiling like an idiot.");
+});
+
+noBtn.addEventListener("mouseover", function() {
+    const x = Math.random() * 400 - 200;
+    const y = Math.random() * 200 - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+noBtn.addEventListener("click", function() {
+    alert("Oh… you actually caught the No button? Impressive 😏");
+});
+</script>
+
+</body>
+</html>
